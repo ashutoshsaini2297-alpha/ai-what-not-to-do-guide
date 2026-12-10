@@ -1,0 +1,2 @@
+use_case,harm_scenario,affected_group,severity_1_5,likelihood_1_5,existing_control,additional_control,owner,residual_risk,review_date
+Example policy summary,Outdated policy summary is followed,Staff and patients,4,2,Document version check,Named policy owner approval,Quality manager,To assess,Before pilot
