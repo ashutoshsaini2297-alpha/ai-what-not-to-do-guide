@@ -1,23 +1,20 @@
-# Ai What Not To Do Guide
+# AI: What Not to Do in Healthcare
 
-**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 5
+**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 5  
 **Author:** Ashutosh Saini
 
 ## Objective
-Ten rules for safe AI use in healthcare, based on logged AI failure modes.
+Translate common generative-AI failure modes into a practical governance checklist for healthcare managers.
 
-## Project status
-Starter repository prepared for the course portfolio. Complete the experiment, add genuine evidence and update this README before presenting it as finished.
+## Contents
+- `healthcare_ai_failure_modes.md`: ten failure modes, safer practices and pre-use checklist.
+- `risk_review_template.csv`: lightweight use-case risk review instrument.
 
-## Suggested contents
-- `README.md` — project overview and reproducibility notes.
-- `prompts/` or `src/` — prompts or implementation.
-- `data/` — synthetic or public data only.
-- `results/` — actual outputs and evaluation evidence.
-- `limitations.md` — known limitations and safety considerations.
+## Academic framing
+The guide draws on WHO's AI-for-health ethics and governance principles. It is an educational synthesis, not a legal compliance checklist or certification.
 
-## Safety and integrity
-Use fictional or public data only. Do not upload patient identifiers, API keys or confidential hospital documents. Clearly distinguish prototype behaviour from validated results.
+## Suggested application
+Choose one proposed administrative AI use case, complete the risk template with relevant stakeholders, identify residual risks and record who owns each control.
 
-## AI use
-Disclose the AI tools used and independently verify important outputs. Write the personal reflection after completing the work.
+## Limitation
+The examples are illustrative. Each organisation must assess its own workflows, applicable requirements and risk context.
