@@ -1,8 +1,7 @@
-# Status
+# Project status
 
-Prepared as a starter on 2026-12-10.
+**Stage:** Governance guide prepared.
 
-Project: ai-what-not-to-do-guide
-Course segment: Day 5
+Completed: ten healthcare AI failure modes, safer practices, pre-use checklist and risk-review template.
 
-Do not describe this repository as fully tested or deployed until the corresponding work has actually been completed.
+Pending: apply the template to a selected use case with stakeholder review and document the resulting risk decisions. This is not a compliance certification.
