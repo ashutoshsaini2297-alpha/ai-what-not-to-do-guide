@@ -1,7 +1,11 @@
 # Project status
 
-**Stage:** Governance guide prepared.
+**Status:** Governance guide and risk-review instrument prepared.
 
-Completed: ten healthcare AI failure modes, safer practices, pre-use checklist and risk-review template.
+## Implemented
+- Ten healthcare AI failure modes with safer practices.
+- Manager pre-use checklist and risk-review CSV.
+- Automated artifact validation: passing.
 
-Pending: apply the template to a selected use case with stakeholder review and document the resulting risk decisions. This is not a compliance certification.
+## Still required
+Apply the risk register to a clearly scoped use case with stakeholder input and cite the institutional policies applicable to that setting. This guide is educational, not a compliance certification.
